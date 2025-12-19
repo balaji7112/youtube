@@ -137,4 +137,4 @@ function cursorAnimation() {
     });
   });
 }
-cursorAnimation();
+cursorAnimation()

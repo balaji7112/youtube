@@ -193,35 +193,43 @@ body {
 #text #select{
     text-transform: uppercase;
     text-decoration: none;
-    color: #333;
-    font-weight: 500;
+    color: #050506;
+    font-weight: 100;
     font-size: 45px;
     margin: 0 20px;
     margin-top:90px;
+   
+   
 }
 
-.fogg{
+#text .fogg{
     width:100%;
-    height:5px;
-    background: #060303;
-    border-radius: 3px;
+    height:10px;
+   background-color: rgb(12, 6, 6);
+    border-radius: 100;
     position: absolute;
-    top:25px;
+    top:15px;
     left:0;
-    text-align: bold;
+    
 }
  
 .fogg span{
-    width:15px;
-    height:100%;
-    background: #000;
-    border-radius: 3px;
+    width:200px;
+    height: 180px;
+    background-color: black;
+    border-radius: 40%;
     position: absolute;
     top:0;
-    left:10px;
+    left:1px;
     animation:moving 7s linear infinite;
+    color: white;
+    font-size: 30px;
+  padding: 20px 30px;
+  padding-bottom: 15px;
 
 }
+
+
 @keyframes moving{
     0%{
         left:-30px;
@@ -434,4 +442,10 @@ body {
     color: #000;
     opacity: 0.8;
 }
+}
+.fogg span:hover{
+    background-color: green;
+    cursor: pointer;
+    font-size: 30px;
+    font-weight: 400;
 }
